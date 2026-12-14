@@ -1,142 +1,34 @@
 <!doctype html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#176b4b">
-<title>Kayseri Kuraklık Biyosensörü</title>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#176b4b"><title>Kayseri Kuraklık Biyosensörü</title>
 <style>
-:root{--green:#176b4b;--green2:#23966a;--mint:#eaf6ef;--ink:#17251f;--muted:#66756d;--line:#dce8e0;--bg:#f5f8f5;--amber:#a8640b;--red:#a63b35}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:linear-gradient(120deg,#14583f,#24956a);color:white;padding:22px 18px 26px}
-.wrap{max-width:980px;margin:auto;padding:0 16px}
-.brand{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:700}
-h1{font-size:clamp(23px,5vw,34px);line-height:1.15;margin:8px 0 6px}
-.sub{opacity:.9;margin:0;font-size:14px}
-main{padding:20px 0 48px}
-.card{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;margin-bottom:15px;box-shadow:0 4px 18px #1c53300a}
-h2{font-size:18px;margin:0 0 12px}
-p.help{font-size:13px;color:var(--muted);margin:5px 0 0}
-.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label{display:block;font-weight:650;font-size:13px;margin-bottom:5px}
-input,select,button{font:inherit}
-input[type=text],select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:white;color:var(--ink)}
-input[type=file]{width:100%;padding:10px;border:1px dashed #9bb9a5;border-radius:11px;background:#f8fcf9}
-.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
-button{border:0;border-radius:11px;padding:11px 15px;font-weight:700;cursor:pointer}
-.primary{background:var(--green);color:white}.secondary{background:var(--mint);color:var(--green)}.quiet{background:#f1f4f2;color:#34443b}
-button:disabled{opacity:.45;cursor:not-allowed}
-.preview{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:14px;align-items:start}
-canvas{width:100%;height:auto;display:block;border-radius:13px;background:#edf2ee;border:1px solid var(--line)}
-.empty{min-height:220px;display:grid;place-items:center;text-align:center;color:var(--muted);background:#f7faf7;border:1px dashed var(--line);border-radius:13px;padding:20px}
-.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
-.metric{padding:12px;border:1px solid var(--line);border-radius:13px;background:#fbfdfb}
-.metric small{display:block;color:var(--muted);font-size:12px}.metric strong{font-size:24px;display:block;margin-top:3px}
-.status{padding:12px 14px;border-radius:12px;background:#f1f4f2;margin-top:12px;font-weight:700}
-.status.warn{background:#fff5e5;color:#87520b}.status.good{background:#eaf6ef;color:#176b4b}
-.note{font-size:12px;color:var(--muted);margin-top:10px}
-.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:700}
-footer{color:var(--muted);font-size:12px;text-align:center;padding:0 16px 28px}
-@media(max-width:650px){.controls,.preview{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.card{padding:14px}.empty{min-height:150px}}
-</style>
-</head>
-<body>
-<header><div class="wrap">
-<div class="brand">Mikroiklim Tarımsal Takip Sistemi</div>
-<h1>Kayseri Kuraklık Biyosensörü</h1>
-<p class="sub">Bitki yaprak görüntülerinden ön değerlendirme ve kayıt aracı</p>
-</div></header>
+:root{--g:#176b4b;--g2:#23966a;--bg:#f4f8f5;--line:#dce8e0;--ink:#17251f;--muted:#64736b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Arial,sans-serif}header{background:linear-gradient(120deg,#14583f,#24956a);color:white;padding:25px 18px}.wrap{max-width:920px;margin:auto;padding:0 16px}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:700}h1{font-size:clamp(24px,5vw,34px);margin:8px 0}.sub{margin:0;opacity:.9}main{padding:20px 0 45px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:14px;box-shadow:0 4px 18px #1c53300a}h2{font-size:18px;margin:0 0 12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}input,select,button{font:inherit}input[type=text],input[type=number],select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:white}input[type=file]{width:100%;padding:10px;border:1px dashed #9bb9a5;border-radius:10px;background:#f8fcf9}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}button{border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}.primary{background:var(--g);color:white}.secondary{background:#eaf6ef;color:var(--g)}.quiet{background:#f1f4f2;color:#34443b}button:disabled{opacity:.45;cursor:not-allowed}.preview{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:start}.placeholder{min-height:190px;display:grid;place-items:center;text-align:center;color:var(--muted);background:#f7faf7;border:1px dashed var(--line);border-radius:12px;padding:15px}canvas{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px}.metric{border:1px solid var(--line);border-radius:12px;padding:11px;background:#fbfdfb}.metric small{display:block;color:var(--muted);font-size:12px}.metric strong{font-size:22px}.status{margin-top:11px;padding:12px;border-radius:10px;background:#f1f4f2}.note{font-size:12px;color:var(--muted);margin-top:10px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:12px;padding:0 15px 25px}@media(max-width:640px){.grid,.preview{grid-template-columns:1fr}.card{padding:14px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">Mikroiklim Tarımsal Takip Sistemi</div><h1>Kayseri Kuraklık Biyosensörü</h1><p class="sub">Bitki yaprak görüntülerinden ön değerlendirme ve ölçüm kayıt aracı</p></div></header>
 <main class="wrap">
-<section class="card">
-<h2>1. Görüntü ve gözlem bilgileri</h2>
-<div class="controls">
-<div><label for="group">Deney grubu</label><select id="group"><option>Kontrol</option><option>Hafif su kısıtı</option><option>Orta su kısıtı</option><option>Yüksek su kısıtı</option><option>Diğer / bilinmiyor</option></select></div>
-<div><label for="plant">Bitki türü / kodu</label><input id="plant" type="text" placeholder="Örn. salon bitkisi A"></div>
-<div><label for="soil">Toprak nem sensörü değeri</label><input id="soil" type="number" step="any" placeholder="Örn. 620"></div>
-<div><label for="soilUnit">Sensör değerinin türü</label><select id="soilUnit"><option value="Ham ADC">Ham ADC değeri</option><option value="Kalibre edilmiş %">Kalibre edilmiş nem (%)</option></select></div>
-<div style="grid-column:1/-1"><label for="photo">Yaprak fotoğrafı (telefon kamerası veya dosya)</label><input id="photo" type="file" accept="image/*" capture="environment"></div>
-</div>
+<section class="card"><h2>1. Görüntü ve ölçüm bilgileri</h2><div class="grid">
+<div><label for="group">Gözlem grubu</label><select id="group"><option>Mevcut bakım koşulu</option><option>Kontrol</option><option>Diğer / bilinmiyor</option></select></div>
+<div><label for="plant">Bitki kodu / türü</label><input id="plant" type="text" placeholder="Örn. B1 - salon bitkisi"></div>
+<div><label for="soil">Toprak nem sensörü değeri</label><input id="soil" type="number" step="any" placeholder="Sensörün ham ADC değeri"></div>
+<div><label for="soilUnit">Değer türü</label><select id="soilUnit"><option>Ham ADC</option><option>Kalibre edilmiş nem (%)</option></select></div>
+<div style="grid-column:1/-1"><label for="photo">Yaprak fotoğrafı</label><input id="photo" type="file" accept="image/*" capture="environment"></div></div>
 <div class="actions"><button class="primary" id="analyze" disabled>Görüntüyü analiz et</button><button class="secondary" id="reset">Temizle</button></div>
-<p class="help">Karşılaştırılabilir sonuçlar için fotoğrafları aynı mesafeden, aynı açıdan ve benzer aydınlatmada çekin. Mümkünse yaprak dışındaki nesneleri kadrajdan çıkarın.</p>
-</section>
-<section class="card">
-<h2>2. Görüntü analizi</h2>
-<div class="preview">
-<div id="previewBox" class="empty">Henüz görüntü seçilmedi.<br>Fotoğraf seçtiğinizde önizleme burada görünecek.</div>
-<div>
-<div class="metrics">
-<div class="metric"><small>Yeşil piksel / tüm görüntü</small><strong id="greenAll">—</strong></div>
-<div class="metric"><small>Sarı piksel / tüm görüntü</small><strong id="yellowAll">—</strong></div>
-<div class="metric"><small>Yeşil / sınıflandırılan renkli alan</small><strong id="greenPlant">—</strong></div>
-<div class="metric"><small>Sınıflandırılan alan / görüntü</small><strong id="plantArea">—</strong></div>
-</div>
-<div id="status" class="status">Analiz bekleniyor.</div>
-<p class="note" id="angleNote">Yaprak yönelim açısı: Bu sürümde güvenilir yaprak konturu ayrıştırması bulunmadığından hesaplanmıyor.</p>
-</div>
-</div>
-<p class="note">Önemli: Bu araç HSV renk eşiklerine dayalı prototip analizidir. Arka plan, ışık, yaprak çeşidi ve kamera ayarları sonucu etkileyebilir. Çıktı tek başına kuraklık teşhisi veya sulama kararı için kullanılamaz.</p>
-</section>
-<section class="card">
-<h2>3. Ölçüm kayıtları</h2>
-<p class="help">Kayıtlar bu tarayıcıda saklanır. Tarayıcı verilerini temizlerseniz kayıtlar silinebilir.</p>
-<div class="actions"><button class="secondary" id="save" disabled>Son analizi kaydet</button><button class="quiet" id="csv">CSV dışa aktar</button><button class="quiet" id="clearRecords">Kayıtları sil</button></div>
-<div class="tablewrap" style="margin-top:12px"><table><thead><tr><th>Tarih</th><th>Grup</th><th>Yeşil/tüm</th><th>Sarı/tüm</th><th>Yeşil/renkli</th><th>Toprak nemi</th><th>Bitki</th></tr></thead><tbody id="records"><tr><td colspan="6">Henüz kayıt yok.</td></tr></tbody></table></div>
-</section>
-<section class="card">
-<h2>Analiz yönteminin kısa açıklaması</h2>
-<p style="margin:0">Fotoğraf tarayıcı içinde işlenir. Her piksel HSV renk uzayına dönüştürülür; tanımlanan yeşil ve sarı HSV aralıklarına düşen pikseller sayılır. Yeşil ve sarı sınıflarının toplamı, bu prototipte “sınıflandırılan renkli alan” olarak raporlanır. Bu değer gerçek yaprak alanı değildir; yaprak segmentasyonu ve kontrollü deneylerle ayrıca doğrulanmalıdır.</p>
-</section>
-</main>
-<footer>Kayseri Kuraklık Biyosensörü · Araştırma prototipi · Sonuçlar deneysel doğrulama gerektirir.</footer>
+<p class="note">Telefonla mümkün olduğunca aynı mesafe, açı ve benzer ışıkta fotoğraf çekin. Bitkilerin olağan bakımını değiştirmeyin.</p></section>
+<section class="card"><h2>2. Görüntü analizi</h2><div class="preview"><div id="preview" class="placeholder">Henüz fotoğraf seçilmedi.</div><div><div class="metrics">
+<div class="metric"><small>Yeşil piksel / tüm görüntü</small><strong id="greenAll">—</strong></div><div class="metric"><small>Sarı piksel / tüm görüntü</small><strong id="yellowAll">—</strong></div>
+<div class="metric"><small>Yeşil / sınıflandırılan renkli piksel</small><strong id="greenClass">—</strong></div><div class="metric"><small>Sınıflandırılan piksel / tüm görüntü</small><strong id="classArea">—</strong></div></div>
+<div id="status" class="status">Analiz bekleniyor.</div><p class="note">Yaprak açısı bu sürümde hesaplanmıyor; güvenilir yaprak segmentasyonu henüz bulunmuyor.</p></div></div>
+<p class="note"><b>Bilimsel sınırlılık:</b> Bu prototip HSV renk eşiklerine göre piksel sayar. Arka plan, ışık, kamera ve bitki türü sonucu etkileyebilir. Ölçülen renkli alan gerçek yaprak alanı değildir. Çıktı tek başına kuraklık teşhisi veya sulama kararı için kullanılamaz.</p></section>
+<section class="card"><h2>3. Ölçüm kayıtları</h2><div class="actions"><button class="secondary" id="save" disabled>Son analizi kaydet</button><button class="quiet" id="csv">CSV dışa aktar</button><button class="quiet" id="clear">Kayıtları sil</button></div><p class="note">Kayıtlar yalnızca bu tarayıcıda saklanır. Tarayıcı verileri silinirse kayıtlar kaybolabilir.</p><div class="tablewrap"><table><thead><tr><th>Tarih</th><th>Bitki</th><th>Toprak</th><th>Yeşil/tüm</th><th>Sarı/tüm</th><th>Yeşil/renkli</th></tr></thead><tbody id="rows"><tr><td colspan="6">Henüz kayıt yok.</td></tr></tbody></table></div></section>
+<section class="card"><h2>Analiz yöntemi</h2><p style="margin:0">Fotoğraf tarayıcı içinde HSV renk uzayına dönüştürülür. Tanımlı yeşil ve sarı HSV aralıklarına düşen pikseller sayılır. Yeşil ve sarı sınıflarının toplamı “sınıflandırılan renkli piksel” olarak raporlanır. Bu prototip henüz yaprak segmentasyonu, fizyolojik stres teşhisi veya doğrulanmış kuraklık sınıflandırması yapmaz.</p></section>
+</main><footer>Kayseri Kuraklık Biyosensörü · Araştırma prototipi</footer>
 <script>
-const $=id=>document.getElementById(id);
-let image=null, last=null;
-let records=[];
-try{records=JSON.parse(localStorage.getItem('kuraklik_records')||'[]')}catch(e){records=[]}
-function renderRecords(){
- const body=$('records'); body.innerHTML='';
- if(!records.length){body.innerHTML='<tr><td colspan="7">Henüz kayıt yok.</td></tr>';return}
- records.slice().reverse().forEach(r=>{const tr=document.createElement('tr');[r.date,r.group,r.greenAll+'%',r.yellowAll+'%',r.greenPlant+'%',(r.soilValue||'—')+' '+(r.soilUnit||''),r.plant].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td)});body.appendChild(tr)})
-}
-function rgbToHsv(r,g,b){
- r/=255;g/=255;b/=255;const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;let h=0,s=max===0?0:d/max,v=max;
- if(d!==0){switch(max){case r:h=((g-b)/d+(g<b?6:0));break;case g:h=(b-r)/d+2;break;default:h=(r-g)/d+4}h*=60}
- return [h/2,s*255,v*255];
-}
-$('photo').addEventListener('change',e=>{
- const f=e.target.files&&e.target.files[0]; if(!f)return;
- const url=URL.createObjectURL(f);const im=new Image();
- im.onload=()=>{image=im;$('previewBox').innerHTML='<canvas id="view"></canvas>';$('analyze').disabled=false;$('save').disabled=true;last=null;};
- im.onerror=()=>alert('Görüntü açılamadı. Başka bir fotoğraf deneyin.');
- im.src=url;
-});
-$('analyze').addEventListener('click',()=>{
- if(!image)return;
- const maxSide=900,scale=Math.min(1,maxSide/Math.max(image.naturalWidth,image.naturalHeight));
- const w=Math.max(1,Math.round(image.naturalWidth*scale)),h=Math.max(1,Math.round(image.naturalHeight*scale));
- const c=$('view');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0,w,h);
- const data=ctx.getImageData(0,0,w,h),px=data.data;let green=0,yellow=0;
- for(let i=0;i<px.length;i+=4){
-   const [H,S,V]=rgbToHsv(px[i],px[i+1],px[i+2]);
-   if(S>=40&&V>=40&&H>=35&&H<85)green++;
-   else if(S>=40&&V>=40&&H>=15&&H<35)yellow++;
- }
- const total=w*h,classified=green+yellow;
- const ga=100*green/total,ya=100*yellow/total,gp=classified?100*green/classified:0,pa=100*classified/total;
- $('greenAll').textContent=ga.toFixed(2)+'%';$('yellowAll').textContent=ya.toFixed(2)+'%';
- $('greenPlant').textContent=gp.toFixed(2)+'%';$('plantArea').textContent=pa.toFixed(2)+'%';
- const status=$('status');status.className='status';
- if(ga<22||ya>12){status.textContent='Renk eşiklerine göre uyarı: sararma / düşük yeşil piksel oranı gözlendi.';status.classList.add('warn')}
- else{status.textContent='Renk eşiklerine göre belirgin uyarı eşiği aşılmadı.';status.classList.add('good')}
- $('angleNote').textContent='Yaprak yönelim açısı: Bu sürümde yaprak ve arka plan konturları güvenilir biçimde ayrıştırılmadığından ölçülmemektedir.';
- last={date:new Date().toLocaleString('tr-TR'),group:$('group').value,plant:$('plant').value,soilValue:$('soil').value,soilUnit:$('soilUnit').value,greenAll:ga.toFixed(2),yellowAll:ya.toFixed(2),greenPlant:gp.toFixed(2),plantArea:pa.toFixed(2)};
- $('save').disabled=false;
-});
-$('save').addEventListener('click',()=>{if(!last)return;records.push(last);localStorage.setItem('kuraklik_records',JSON.stringify(records));renderRecords();$('save').disabled=true});
-$('reset').addEventListener('click',()=>{image=null;last=null;$('photo').value='';$('previewBox').className='empty';$('previewBox').textContent='Henüz görüntü seçilmedi. Fotoğraf seçtiğinizde önizleme burada görünecek.';['greenAll','yellowAll','greenPlant','plantArea'].forEach(id=>$(id).textContent='—');$('status').className='status';$('status').textContent='Analiz bekleniyor.';$('angleNote').textContent='Yaprak yönelim açısı: Bu sürümde güvenilir yaprak konturu ayrıştırması bulunmadığından hesaplanmıyor.';$('analyze').disabled=true;$('save').disabled=true});
-$('csv').addEventListener('click',()=>{if(!records.length){alert('Dışa aktarılacak kayıt yok.');return}const cols=['date','group','plant','soilValue','soilUnit','greenAll','yellowAll','greenPlant','plantArea'];const csv=[cols.join(';'),...records.map(r=>cols.map(k=>'"'+String(r[k]??'').replaceAll('"','""')+'"').join(';'))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='kuraklik_olcumleri.csv';a.click();URL.revokeObjectURL(a.href)});
-$('clearRecords').addEventListener('click',()=>{if(confirm('Bu tarayıcıdaki tüm ölçüm kayıtları silinsin mi?')){records=[];localStorage.removeItem('kuraklik_records');renderRecords()}});
-renderRecords();
-</script>
-</body>
-</html>
+const $=id=>document.getElementById(id);let img=null,last=null,records=[];try{records=JSON.parse(localStorage.getItem('kuraklik_records')||'[]')}catch(e){}
+function drawRows(){let b=$('rows');b.innerHTML='';if(!records.length){b.innerHTML='<tr><td colspan="6">Henüz kayıt yok.</td></tr>';return}records.slice().reverse().forEach(r=>{let tr=document.createElement('tr');[r.date,r.plant,(r.soil||'—')+' '+(r.unit||''),r.green+'%',r.yellow+'%',r.greenClass+'%'].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.appendChild(td)});b.appendChild(tr)})}
+function hsv(r,g,b){r/=255;g/=255;b/=255;let mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn,h=0,s=mx===0?0:d/mx;if(d){if(mx===r)h=((g-b)/d+(g<b?6:0));else if(mx===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60}return[h/2,s*255,mx*255]}
+$('photo').onchange=e=>{let f=e.target.files[0];if(!f)return;let u=URL.createObjectURL(f),im=new Image();im.onload=()=>{img=im;$('preview').className='';$('preview').innerHTML='<canvas id="canvas"></canvas>';$('analyze').disabled=false;$('save').disabled=true;last=null};im.onerror=()=>alert('Fotoğraf açılamadı.');im.src=u};
+$('analyze').onclick=()=>{if(!img)return;let sc=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight)),w=Math.round(img.naturalWidth*sc),h=Math.round(img.naturalHeight*sc),c=$('canvas');c.width=w;c.height=h;let x=c.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0,w,h);let d=x.getImageData(0,0,w,h).data,g=0,y=0;for(let i=0;i<d.length;i+=4){let [H,S,V]=hsv(d[i],d[i+1],d[i+2]);if(S>=40&&V>=40&&H>=35&&H<85)g++;else if(S>=40&&V>=40&&H>=15&&H<35)y++}let n=w*h,k=g+y,ga=100*g/n,ya=100*y/n,gc=k?100*g/k:0,ca=100*k/n;$('greenAll').textContent=ga.toFixed(2)+'%';$('yellowAll').textContent=ya.toFixed(2)+'%';$('greenClass').textContent=gc.toFixed(2)+'%';$('classArea').textContent=ca.toFixed(2)+'%';$('status').textContent='Renk ölçümü tamamlandı. Bu değerlerden tek başına kuraklık sonucu çıkarılamaz.';last={date:new Date().toLocaleString('tr-TR'),plant:$('plant').value,soil:$('soil').value,unit:$('soilUnit').value,green:ga.toFixed(2),yellow:ya.toFixed(2),greenClass:gc.toFixed(2)};$('save').disabled=false};
+$('save').onclick=()=>{if(!last)return;records.push(last);localStorage.setItem('kuraklik_records',JSON.stringify(records));drawRows();$('save').disabled=true};
+$('reset').onclick=()=>{img=null;last=null;$('photo').value='';$('preview').className='placeholder';$('preview').textContent='Henüz fotoğraf seçilmedi.';['greenAll','yellowAll','greenClass','classArea'].forEach(k=>$(k).textContent='—');$('status').textContent='Analiz bekleniyor.';$('analyze').disabled=true;$('save').disabled=true};
+$('csv').onclick=()=>{if(!records.length){alert('Kayıt bulunmuyor.');return}let keys=['date','plant','soil','unit','green','yellow','greenClass'];let s=[keys.join(';'),...records.map(r=>keys.map(k=>'"'+String(r[k]??'').replaceAll('"','""')+'"').join(';'))].join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+s],{type:'text/csv;charset=utf-8'}));a.download='kuraklik_olcumleri.csv';a.click();URL.revokeObjectURL(a.href)};
+$('clear').onclick=()=>{if(confirm('Bu tarayıcıdaki kayıtlar silinsin mi?')){records=[];localStorage.removeItem('kuraklik_records');drawRows()}};drawRows();
+</script></body></html>
